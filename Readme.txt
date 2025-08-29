@@ -1,6 +1,6 @@
 How to run
 1) Install system deps for OCR (Tesseract):
-- Windows: https://github.com/UB-Mannheim/tesseract/wiki (install and note the path)
+- Windows: https://github.com/UB-Mannheim/tesseract/wiki (install it and note the path)
 - macOS (Homebrew): brew install tesseract
 - Ubuntu/Debian: sudo apt-get update && sudo apt-get install -y tesseract-ocr
 
